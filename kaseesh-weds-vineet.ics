@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kaseesh weds Vineet//Wedding invite//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kaseesh-weds-vineet-phere-20270210
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Kaseesh weds Vineet - Phere
+DESCRIPTION:Phere at 10:30 AM (India time). Wedding celebrations 8-10 Febr
+ uary 2027.
+LOCATION:The Grand Bahubali Resort\, Balotra\, Rajasthan
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
